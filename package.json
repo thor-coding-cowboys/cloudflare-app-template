@@ -50,6 +50,17 @@
 		"void:db:studio": "bun --cwd apps/void db:studio",
 		"void:deploy": "bun --cwd apps/void deploy"
 	},
+	"overrides": {
+		"@tailwindcss/vite": {
+			"vite": "7.3.8"
+		},
+		"vitest": {
+			"vite": "7.3.8"
+		},
+		"vite-node": {
+			"vite": "7.3.8"
+		}
+	},
 	"type": "module",
 	"workspaces": [
 		"apps/*",
